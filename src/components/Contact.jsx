@@ -36,17 +36,7 @@ export function Contact({ formData, formInput,  handleClick }) {
                 </div>
             </form>
             
-            <div className="submitEdit">
-                <div className="submitBtn">
-                    <button 
-                        onClick={handleClick}>
-                        Submit
-                    </button>
-                </div>
-                <div className="editBtn">
-                    <button>Edit</button>
-                </div>
-            </div>
+            
         </div>
         
         

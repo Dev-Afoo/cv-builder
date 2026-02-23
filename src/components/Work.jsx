@@ -1,22 +1,40 @@
 import '../style.css'
 
-export function Work() {
+export function Work({expData, expInput}) {
     return(
         <div>
-            <form className="formDetails2">
-                <div>
-                    <div className="desc">
-                        <label>Name of Company : </label>
-                        <input type="text"></input>
-                        <label>Years worked : </label>
-                        <input type="number" max="99"></input>
-                        <textarea rows="10" cols="100" name="description" maxLength="300">
-                            Enter your work title and areas of responsibilities...
-                        </textarea>
-                    </div>
-                </div>
+            <div className="workexpForm">
+                <div id="expLabel"> 
+                    <label>Name of Company : </label>
+                    <input 
+                        value={expData.companyName}
+                        type="text" 
+                        name="companyName"
+                        onChange={expInput}   
+                    />
 
-            </form>
+                    <label>Years worked : </label>
+                    <input 
+                    value={expData.years}
+                    type="number" 
+                    max="99"
+                    name="years"
+                    onChange={expInput}
+                    />
+                </div>
+                <textarea 
+                    className="text-box"
+                    value={expData.exp}
+                    rows="10" 
+                    cols="100" 
+                    name="exp" 
+                    onChange={expInput}
+                    maxLength="300"
+                    placeholder='Enter your work title and areas of responsibilities...'
+                    >
+                        
+                </textarea>
+            </div>
         </div>
     );
 }
