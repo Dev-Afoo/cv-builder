@@ -29,7 +29,7 @@ export function Work({expData, expInput}) {
                     cols="100" 
                     name="exp" 
                     onChange={expInput}
-                    maxLength="300"
+                    maxLength="800"
                     placeholder='Enter your work title and areas of responsibilities...'
                     >
                         

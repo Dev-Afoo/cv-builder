@@ -5,6 +5,8 @@
     flex-direction: column;
     align-items: center;
 
+    columns: 100px;
+
 }
 
 
@@ -48,5 +50,11 @@
 #expLabel {
     display: flex;
     justify-content: space-evenly;
+}
+
+.resume-display {
+    text-align: center;  /* Use text-align NOT align-items to simply center text in HTML*/
+    width: 100%;
+    margin: 0 auto;
 }
 
