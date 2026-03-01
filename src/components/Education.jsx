@@ -12,11 +12,11 @@ export function Education({eduData, eduInput}) {
                         onChange={eduInput}
                         >
                           {/*Select tags can take props for value, then use value='string' for options*/ }
-                        <option value="highschool">highschool</option>
-                        <option value="technical college">technical college</option>
-                        <option value="diploma">diploma</option>
-                        <option value="university">university</option>
-                        <option value="post-grad">post-grad</option>
+                        <option value="highschool">Highschool</option>
+                        <option value="technical college">Technical college</option>
+                        <option value="diploma">Diploma</option>
+                        <option value="university">University</option>
+                        <option value="post-grad">Post-grad</option>
                     </select>
 
                 </div>

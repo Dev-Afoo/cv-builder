@@ -1,0 +1,30 @@
+.resume-display {
+    text-align: center;  /* Use text-align NOT align-items to simply center text in HTML*/
+    min-width: 100%;
+    margin: 0 auto;
+}
+
+
+.remove-bullet {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: rgb(229, 227, 231);
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.work-exp {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    margin-left: 20vw;
+    margin-right: 20vw;
+
+    white-space: pre-wrap;
+
+}

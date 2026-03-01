@@ -1,13 +1,25 @@
-/* Resume Builder Box */
 
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+
+}
+
+/* Resume Builder Box */
+/* Margin-left and right units changed to vw (viewport width) to allow for window resize */
 .builder-box {
     display: flex;
     flex-direction: column;
     align-items: center;
-
-    columns: 100px;
-
+    border: solid 1px;
+    margin-left: 25vw;
+    margin-right: 25vw;
+    min-width: 15em;
 }
+
 
 
 /* Form CSS*/
@@ -15,31 +27,44 @@
 .submitEdit {
     display: flex;
     justify-content: center;
-    gap: 20px;
-    margin: 20px;
+    gap: 1.25em;
+    margin: 1.25em;
+}
+
+.form-boarder {
+    border: solid black 1px;
 }
 
 .formDetails {
     max-width: 80%;
-    border: solid 1px;
-    padding: 20px 20px 20px 20px;
-    margin: 20px;
+    padding: 1.25em 15em 1.25em 15em;
+    margin: 1.25em;
 }
+
 
 .workexpForm {
     display: flex;
     flex-direction: column;
+    align-items: center;
     max-width: 100%;
+    min-width: 15em;
     flex-wrap: wrap;
     border: solid 1px;
-    padding: 20px 20px 20px 20px;
-    margin: 20px;
-    gap: 40px;
+    padding: 1.25em 1.25em 1.25em 1.25em;
+    margin: 1.25rem;
+    margin-left: 25vw;
+    margin-right: 25vw;
+    gap: 2.5rem;
 
 }
 
 .workexpForm .text-box {
+    display: flex;
+    align-items: center;
+
     max-width: 100%;
+    min-width: 15em;
+
     height: 40%;
     resize: none;
     overflow-y: scroll;
@@ -47,14 +72,16 @@
 
 }
 
-#expLabel {
-    display: flex;
-    justify-content: space-evenly;
+.center-text {
+    text-align: center;
 }
 
-.resume-display {
-    text-align: center;  /* Use text-align NOT align-items to simply center text in HTML*/
-    width: 100%;
-    margin: 0 auto;
-}
+/* #expLabel {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+} */
+
+
 

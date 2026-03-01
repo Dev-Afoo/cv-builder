@@ -3,6 +3,7 @@ import { Contact } from './components/Contact.jsx'
 import { Education } from './components/Education.jsx'
 import { Work } from './components/Work.jsx'
 import { Skills } from './components/Skills.jsx'
+import "./cvdisplay.css"
 
 
 
@@ -17,6 +18,12 @@ function App() {
   const [expData, setExpData] = useState({companyName: '', years: '', exp: ''});
   const [skillsData, setSkillsData] = useState({skills: ''});
   const [skillsArray, setSkillsArray] = useState([]);
+
+  const defaultInput = {
+    skills: ''
+  };
+
+
 
   const [isClicked, setIsClicked] = useState(false);
 
@@ -53,14 +60,16 @@ function App() {
       key: crypto.randomUUID()
     }]);
     alert(`${skillsData.skills} was added`);  
+    setSkillsData({...defaultInput});
   }
 
   return (
     <>
     {/* If Submit was NOT clicked, then display our form for user input */}
     {!isClicked && 
+      <>
+      <h1 className="title">CV Resume Builder</h1>
       <div className="builder-box">
-        <h1>CV Resume Builder</h1>
         <Contact 
           formData={formData}
           formInput={formInput}
@@ -76,12 +85,13 @@ function App() {
           skillsInput={skillsInput}
           addSkills={addSkills}
         />
-        <Work
+      </div>
+      <Work
           expData={expData}
           expInput={expInput}
 
         />
-    </div>
+      </>
     }
     
 
@@ -116,30 +126,40 @@ function App() {
             <p>{formData.phone}</p>
           </div>
           <div className="Education">
-            <h2>Education History</h2>
+            <div className="header">
+              <h2>Education History</h2>
+            </div>
             <p><b>Highest Level of Education: </b> {eduData.study}</p>
-            <p>{formData.name} has attained a {eduData.title} from {eduData.school} having finished their studies on {eduData.grad}</p>
+            <p>{eduData.title}</p>
+            <p>{eduData.school}</p>
+            <p> Graduated : {eduData.grad}</p>
           </div>
 
           <div className="Skills">
+            <div className="header">
+              <h2>Skill Set</h2>
+            </div>
             {/* Loop through all skills of skillsArray and display them */}
-            <ul>
+            <ul className="remove-bullet">
               {skillsArray.map((x) => (
                 <li key={x.key}>{x.skills}</li>
               ))}
             </ul>
-            {console.log(skillsArray)}
           </div>
 
           <div className="Experience">
-            <h2>Work Experience</h2>
+            <div className="header">
+              <h2>Work Experience</h2>
+            </div>
             <p>{expData.companyName} : {expData.years} years</p>
-            <p>{expData.exp}</p>
+            <div className="work-exp">
+              <p>{expData.exp}</p>
+            </div>
           </div>
         </div>
       ) : (
-        <div>
-          Generating Live preview...
+        <div className="center-text">
+          Building your resume...
         </div>
       )}
     </>

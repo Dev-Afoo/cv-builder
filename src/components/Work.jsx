@@ -4,7 +4,7 @@ export function Work({expData, expInput}) {
     return(
         <div>
             <div className="workexpForm">
-                <div id="expLabel"> 
+                <div> 
                     <label>Name of Company : </label>
                     <input 
                         value={expData.companyName}
